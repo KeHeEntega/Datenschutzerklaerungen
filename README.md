@@ -5,6 +5,6 @@
 | App | Seite |
 |---|---|
 | ENTEGA Messapp (`de.entegagt.Messapp`) | `messapp.html` |
-| Auslastungsliste (`de.entega.auslastung`) | `auslastungsliste.html` |
+| Auslastungsliste (`de.entegagt.auslastung`) | `auslastungsliste.html` |
 
 Die Vorlagen liegen in den App-Repos unter `play-store/datenschutz.html`. Ändert sich dort etwas, die Seite hier nachziehen.
